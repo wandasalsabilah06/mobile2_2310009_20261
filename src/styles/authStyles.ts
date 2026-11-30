@@ -132,6 +132,9 @@ export const authStyles = StyleSheet.create({
     fontSize: 15,
     fontWeight: "700",
   },
+  primaryButtonDisabled: {
+    opacity: 0.65,
+  },
   dividerRow: {
     flexDirection: "row",
     alignItems: "center",
@@ -162,5 +165,11 @@ export const authStyles = StyleSheet.create({
     fontSize: 13.5,
     fontWeight: "700",
     color: "#800020",
+  },
+  loadingContainer: {
+    flex: 1,
+    justifyContent: "center",
+    alignItems: "center",
+    backgroundColor: "#FBF7F7",
   },
 });

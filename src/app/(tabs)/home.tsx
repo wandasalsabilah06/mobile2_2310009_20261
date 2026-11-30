@@ -1,11 +1,23 @@
+import { getAuthSession, UserData } from "@/services/authService";
 import { homeStyles } from "@/styles/homeStyles";
 import { Ionicons } from "@expo/vector-icons";
-import { router, useLocalSearchParams } from "expo-router";
+import { router, useFocusEffect } from "expo-router";
+import { useCallback, useState } from "react";
 import { Alert, ScrollView, Text, TouchableOpacity, View } from "react-native";
 import { SafeAreaView } from "react-native-safe-area-context";
 
 export default function HomeScreen() {
-  const { email } = useLocalSearchParams<{ email?: string }>();
+  const [user, setUser] = useState<UserData | null>(null);
+
+  // Muat ulang data user setiap kali tab Beranda difokuskan,
+  // sehingga perubahan dari tab Profil langsung terlihat
+  useFocusEffect(
+    useCallback(() => {
+      getAuthSession().then((session) => {
+        if (session) setUser(session.user);
+      });
+    }, []),
+  );
 
   const handleMenuPress = (menuName: string, targetRoute?: string) => {
     if (targetRoute) {
@@ -25,17 +37,19 @@ export default function HomeScreen() {
         contentContainerStyle={homeStyles.scrollContent}
         showsVerticalScrollIndicator={false}
       >
-        {/* Kartu Sambutan Sederhana */}
+        {/* Kartu Sambutan */}
         <View style={homeStyles.welcomeCard}>
           <View style={homeStyles.statusBadge}>
             <Ionicons name="checkmark-circle" size={15} color="#059669" />
             <Text style={homeStyles.statusBadgeText}>
-              Berhasil Masuk (UI Mode)
+              Terhubung ke Server Laravel 13
             </Text>
           </View>
-          <Text style={homeStyles.greetingTitle}>Halo, Selamat Datang!</Text>
+          <Text style={homeStyles.greetingTitle}>
+            Halo, {user?.name || "Selamat Datang"}!
+          </Text>
           <Text style={homeStyles.greetingEmail}>
-            {email || "mahasiswa@kampus.ac.id"}
+            {user?.email || "mahasiswa@kampus.ac.id"}
           </Text>
         </View>
 
@@ -57,10 +71,8 @@ export default function HomeScreen() {
               activeOpacity={0.75}
               onPress={() => handleMenuPress("Produk", "/produk")}
             >
-              <View
-                style={[homeStyles.menuIconWrapper, homeStyles.iconBgMaroon]}
-              >
-                <Ionicons name="cube" size={26} color="#800020" />
+              <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgBlue]}>
+                <Ionicons name="cube" size={26} color="#DB2777" />
               </View>
               <Text style={homeStyles.menuLabel}>Produk</Text>
             </TouchableOpacity>
@@ -74,7 +86,7 @@ export default function HomeScreen() {
               <View
                 style={[homeStyles.menuIconWrapper, homeStyles.iconBgGreen]}
               >
-                <Ionicons name="people" size={26} color="#059669" />
+                <Ionicons name="people" size={26} color="#9333EA" />
               </View>
               <Text style={homeStyles.menuLabel}>Pelanggan</Text>
             </TouchableOpacity>
@@ -88,7 +100,7 @@ export default function HomeScreen() {
               <View
                 style={[homeStyles.menuIconWrapper, homeStyles.iconBgAmber]}
               >
-                <Ionicons name="business" size={26} color="#D97706" />
+                <Ionicons name="business" size={26} color="#EA580C" />
               </View>
               <Text style={homeStyles.menuLabel}>Supplier</Text>
             </TouchableOpacity>
@@ -99,7 +111,7 @@ export default function HomeScreen() {
               activeOpacity={0.75}
               onPress={() => handleMenuPress("Barang Masuk")}
             >
-              <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgCyan]}>
+              <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgTeal]}>
                 <Ionicons name="download" size={26} color="#0891B2" />
               </View>
               <Text style={homeStyles.menuLabel}>Barang Masuk</Text>
@@ -111,13 +123,10 @@ export default function HomeScreen() {
               activeOpacity={0.75}
               onPress={() => handleMenuPress("Barang Keluar")}
             >
-              <View
-                style={[homeStyles.menuIconWrapper, homeStyles.iconBgViolet]}
-              >
-                <Ionicons name="share" size={26} color="#7C3AED" />
+              <View style={[homeStyles.menuIconWrapper, homeStyles.iconBgRose]}>
+                <Ionicons name="share" size={26} color="#E11D48" />
               </View>
               <Text style={homeStyles.menuLabel}>Barang Keluar</Text>
-              {/* <View style={styles.wanda}></View> */}
             </TouchableOpacity>
           </View>
         </View>
