@@ -1,9 +1,8 @@
 import { StyleSheet } from "react-native";
-
 export const authStyles = StyleSheet.create({
   safeArea: {
     flex: 1,
-    backgroundColor: "#FBF7F7",
+    backgroundColor: "#FFF7FA",
   },
   flexContainer: {
     flex: 1,
@@ -20,11 +19,11 @@ export const authStyles = StyleSheet.create({
     borderRadius: 12,
     backgroundColor: "#FFFFFF",
     borderWidth: 1,
-    borderColor: "#F3D5DA",
+    borderColor: "#FBCFE8",
     justifyContent: "center",
     alignItems: "center",
     marginBottom: 18,
-    shadowColor: "#2D0A12",
+    shadowColor: "#831843",
     shadowOffset: { width: 0, height: 2 },
     shadowOpacity: 0.05,
     shadowRadius: 6,
@@ -38,9 +37,9 @@ export const authStyles = StyleSheet.create({
     width: 64,
     height: 64,
     borderRadius: 20,
-    backgroundColor: "#FDF2F4",
+    backgroundColor: "#FDF2F8",
     borderWidth: 1.5,
-    borderColor: "#F3D5DA",
+    borderColor: "#FBCFE8",
     justifyContent: "center",
     alignItems: "center",
     marginBottom: 14,
@@ -48,13 +47,13 @@ export const authStyles = StyleSheet.create({
   title: {
     fontSize: 24,
     fontWeight: "800",
-    color: "#2D0A12",
+    color: "#500724",
     letterSpacing: -0.3,
     textAlign: "center",
   },
   subtitle: {
     fontSize: 13.5,
-    color: "#6B5A5E",
+    color: "#6B7280",
     textAlign: "center",
     marginTop: 6,
     lineHeight: 20,
@@ -65,10 +64,10 @@ export const authStyles = StyleSheet.create({
     borderRadius: 22,
     padding: 20,
     borderWidth: 1,
-    borderColor: "#F3D5DA",
-    shadowColor: "#2D0A12",
+    borderColor: "#FBCFE8",
+    shadowColor: "#831843",
     shadowOffset: { width: 0, height: 8 },
-    shadowOpacity: 0.07,
+    shadowOpacity: 0.06,
     shadowRadius: 18,
     elevation: 3,
   },
@@ -78,22 +77,22 @@ export const authStyles = StyleSheet.create({
   label: {
     fontSize: 13,
     fontWeight: "600",
-    color: "#4A0D1A",
+    color: "#831843",
     marginBottom: 7,
   },
   inputWrapper: {
     flexDirection: "row",
     alignItems: "center",
-    backgroundColor: "#FBF7F7",
+    backgroundColor: "#FFF7FA",
     borderWidth: 1.5,
-    borderColor: "#F3D5DA",
+    borderColor: "#FBCFE8",
     borderRadius: 14,
     paddingHorizontal: 14,
     height: 50,
   },
   inputWrapperFocused: {
     backgroundColor: "#FFFFFF",
-    borderColor: "#800020",
+    borderColor: "#DB2777",
   },
   inputIcon: {
     marginRight: 10,
@@ -101,7 +100,7 @@ export const authStyles = StyleSheet.create({
   input: {
     flex: 1,
     fontSize: 14,
-    color: "#2D0A12",
+    color: "#500724",
   },
   eyeButton: {
     paddingLeft: 8,
@@ -109,21 +108,21 @@ export const authStyles = StyleSheet.create({
   },
   helperText: {
     fontSize: 11.5,
-    color: "#9A8A8E",
+    color: "#9CA3AF",
     marginTop: 5,
   },
   primaryButton: {
     flexDirection: "row",
-    backgroundColor: "#800020",
+    backgroundColor: "#DB2777",
     borderRadius: 14,
     height: 52,
     justifyContent: "center",
     alignItems: "center",
     gap: 8,
     marginTop: 6,
-    shadowColor: "#800020",
+    shadowColor: "#DB2777",
     shadowOffset: { width: 0, height: 6 },
-    shadowOpacity: 0.28,
+    shadowOpacity: 0.25,
     shadowRadius: 12,
     elevation: 4,
   },
@@ -131,9 +130,6 @@ export const authStyles = StyleSheet.create({
     color: "#FFFFFF",
     fontSize: 15,
     fontWeight: "700",
-  },
-  primaryButtonDisabled: {
-    opacity: 0.65,
   },
   dividerRow: {
     flexDirection: "row",
@@ -143,11 +139,11 @@ export const authStyles = StyleSheet.create({
   dividerLine: {
     flex: 1,
     height: 1,
-    backgroundColor: "#F3D5DA",
+    backgroundColor: "#FBCFE8",
   },
   dividerText: {
     fontSize: 12,
-    color: "#9A8A8E",
+    color: "#9CA3AF",
     marginHorizontal: 12,
     fontWeight: "500",
   },
@@ -159,17 +155,20 @@ export const authStyles = StyleSheet.create({
   },
   footerText: {
     fontSize: 13.5,
-    color: "#6B5A5E",
+    color: "#6B7280",
   },
   footerLink: {
     fontSize: 13.5,
     fontWeight: "700",
-    color: "#800020",
+    color: "#DB2777",
+  },
+  primaryButtonDisabled: {
+    opacity: 0.65,
   },
   loadingContainer: {
     flex: 1,
     justifyContent: "center",
     alignItems: "center",
-    backgroundColor: "#FBF7F7",
+    backgroundColor: "#F8FAFC",
   },
 });

@@ -122,14 +122,4 @@ export const homeStyles = StyleSheet.create({
     backgroundColor: "#F5F3FF",
     borderColor: "#EDE9FE",
   },
-
-    iconBgBlue: {
-    backgroundColor: "#DBEAFE",
-  },
-  iconBgTeal: {
-    backgroundColor: "#CCFBF1",
-  },
-  iconBgRose: {
-    backgroundColor: "#FFE4E6",
-  },
 });

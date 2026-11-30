@@ -1,22 +1,20 @@
 import { StyleSheet } from "react-native";
-
 export const tabNavColors = {
-  active: "#800020",
-  inactive: "#6B5A5E",
+  active: "#DB2777",
+  inactive: "#9CA3AF",
   headerBg: "#FFFFFF",
-  headerTint: "#2D0A12",
+  headerTint: "#500724",
   surface: "#FFFFFF",
-  border: "#F3D5DA",
+  border: "#FBCFE8",
 };
-
 export const tabStyles = StyleSheet.create({
   tabBar: {
     backgroundColor: "#FFFFFF",
     borderTopWidth: 1,
-    borderTopColor: "#F3D5DA",
-    shadowColor: "#2D0A12",
+    borderTopColor: "#FBCFE8",
+    shadowColor: "#831843",
     shadowOffset: { width: 0, height: -4 },
-    shadowOpacity: 0.05,
+    shadowOpacity: 0.04,
     shadowRadius: 12,
     elevation: 8,
   },
@@ -39,16 +37,16 @@ export const tabStyles = StyleSheet.create({
   headerStyle: {
     backgroundColor: "#FFFFFF",
     borderBottomWidth: 1,
-    borderBottomColor: "#F3D5DA",
+    borderBottomColor: "#FBCFE8",
   },
   headerTitleStyle: {
     fontWeight: "700",
     fontSize: 17,
-    color: "#2D0A12",
+    color: "#500724",
   },
   screenContainer: {
     flex: 1,
-    backgroundColor: "#FBF7F7",
+    backgroundColor: "#FFF7FA",
   },
   scrollContent: {
     padding: 20,
@@ -59,10 +57,10 @@ export const tabStyles = StyleSheet.create({
     borderRadius: 18,
     padding: 18,
     borderWidth: 1,
-    borderColor: "#F3D5DA",
-    shadowColor: "#2D0A12",
+    borderColor: "#FBCFE8",
+    shadowColor: "#831843",
     shadowOffset: { width: 0, height: 4 },
-    shadowOpacity: 0.06,
+    shadowOpacity: 0.05,
     shadowRadius: 12,
     elevation: 2,
   },
@@ -72,20 +70,20 @@ export const tabStyles = StyleSheet.create({
     justifyContent: "space-between",
     marginBottom: 10,
   },
-  badgePrimary: {
+  badgeBlue: {
     alignSelf: "flex-start",
     flexDirection: "row",
     alignItems: "center",
     gap: 6,
-    backgroundColor: "#FDF2F4",
+    backgroundColor: "#FDF2F8",
     paddingHorizontal: 10,
     paddingVertical: 5,
     borderRadius: 999,
   },
-  badgePrimaryText: {
+  badgeBlueText: {
     fontSize: 11.5,
     fontWeight: "700",
-    color: "#800020",
+    color: "#DB2777",
   },
   badgeGreen: {
     alignSelf: "flex-start",
@@ -105,11 +103,11 @@ export const tabStyles = StyleSheet.create({
   sectionTitle: {
     fontSize: 18,
     fontWeight: "800",
-    color: "#2D0A12",
+    color: "#500724",
   },
   sectionSubtitle: {
     fontSize: 13,
-    color: "#6B5A5E",
+    color: "#6B7280",
     lineHeight: 19,
     marginTop: 4,
   },
@@ -118,7 +116,7 @@ export const tabStyles = StyleSheet.create({
     borderRadius: 14,
     padding: 14,
     borderWidth: 1,
-    borderColor: "#F3D5DA",
+    borderColor: "#FBCFE8",
     flexDirection: "row",
     alignItems: "center",
     justifyContent: "space-between",
@@ -133,24 +131,24 @@ export const tabStyles = StyleSheet.create({
     width: 42,
     height: 42,
     borderRadius: 12,
-    backgroundColor: "#FDF2F4",
+    backgroundColor: "#FDF2F8",
     alignItems: "center",
     justifyContent: "center",
   },
   listItemTitle: {
     fontSize: 14,
     fontWeight: "700",
-    color: "#2D0A12",
+    color: "#500724",
   },
   listItemMeta: {
     fontSize: 12,
-    color: "#6B5A5E",
+    color: "#6B7280",
     marginTop: 2,
   },
   listItemPrice: {
     fontSize: 13.5,
     fontWeight: "700",
-    color: "#800020",
+    color: "#DB2777",
   },
   statGrid: {
     flexDirection: "row",
@@ -162,17 +160,17 @@ export const tabStyles = StyleSheet.create({
     borderRadius: 16,
     padding: 16,
     borderWidth: 1,
-    borderColor: "#F3D5DA",
+    borderColor: "#FBCFE8",
   },
   statLabel: {
     fontSize: 12,
-    color: "#6B5A5E",
+    color: "#6B7280",
     fontWeight: "600",
   },
   statValue: {
     fontSize: 18,
     fontWeight: "800",
-    color: "#2D0A12",
+    color: "#500724",
     marginTop: 6,
   },
   profileAvatar: {
@@ -180,15 +178,14 @@ export const tabStyles = StyleSheet.create({
     height: 92,
     borderRadius: 46,
 
-    backgroundColor: "#EFF6FF",
+    backgroundColor: "#FDF2F8",
     borderWidth: 2,
-    borderColor: "#DBEAFE",
+    borderColor: "#FBCFE8",
     alignItems: "center",
     justifyContent: "center",
     marginBottom: 12,
     overflow: "hidden",
     position: "relative",
-
   },
   logoutButton: {
     flexDirection: "row",
@@ -207,7 +204,6 @@ export const tabStyles = StyleSheet.create({
     fontWeight: "700",
     color: "#DC2626",
   },
-
   profileHeaderCard: {
     backgroundColor: "#FFFFFF",
     borderRadius: 20,
@@ -256,11 +252,11 @@ export const tabStyles = StyleSheet.create({
   photoActionButtonText: {
     fontSize: 13,
     fontWeight: "700",
-    color: "#2563EB",
+    color: "#DB2777",
   },
   photoHintText: {
     fontSize: 11.5,
-    color: "#64748B",
+    color: "#142135",
     marginTop: 8,
     textAlign: "center",
   },
@@ -294,7 +290,7 @@ export const tabStyles = StyleSheet.create({
     color: "#64748B",
   },
   segmentTextActive: {
-    color: "#2563EB",
+    color: "##DB2777",
     fontWeight: "700",
   },
   formGroup: {
@@ -333,7 +329,7 @@ export const tabStyles = StyleSheet.create({
     alignItems: "center",
     justifyContent: "center",
     gap: 8,
-    backgroundColor: "#2563EB",
+    backgroundColor: "#DB2777",
     borderRadius: 13,
     height: 48,
     marginTop: 4,
@@ -347,5 +343,3 @@ export const tabStyles = StyleSheet.create({
     color: "#FFFFFF",
   },
 });
-
-

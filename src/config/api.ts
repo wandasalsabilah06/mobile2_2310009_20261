@@ -1,7 +1,6 @@
 export const API_BASE_URL = "http://192.168.100.167:8000/api";
 export const API_ORIGIN = API_BASE_URL.replace(/\/api\/?$/, "");
 
-
 export const API_ENDPOINTS = {
   LOGIN: `${API_BASE_URL}/login`,
   REGISTER: `${API_BASE_URL}/register`,
@@ -9,7 +8,6 @@ export const API_ENDPOINTS = {
   UPDATE_PROFILE: `${API_BASE_URL}/profile`,
   UPDATE_PASSWORD: `${API_BASE_URL}/profile/password`,
   UPDATE_PHOTO: `${API_BASE_URL}/profile/photo`,
-
   LOGOUT: `${API_BASE_URL}/logout`,
 };
 

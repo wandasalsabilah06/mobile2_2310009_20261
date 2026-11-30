@@ -33,14 +33,17 @@
           "imageWidth": 76
         }
       ],
-       [
+      [
         "expo-image-picker",
         {
           "photosPermission": "Aplikasi membutuhkan akses galeri untuk memilih foto profil Anda.",
           "cameraPermission": "Aplikasi membutuhkan akses kamera untuk mengambil foto profil secara langsung.",
           "microphonePermission": false
         }
-      ]
+      ],
+      "expo-image",
+      "expo-status-bar",
+      "expo-web-browser"
     ],
     "experiments": {
       "typedRoutes": true,
