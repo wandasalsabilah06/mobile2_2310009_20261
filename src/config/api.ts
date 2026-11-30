@@ -1,4 +1,4 @@
-export const API_BASE_URL = "http://192.168.100.167:8000/api";
+export const API_BASE_URL = "https://wanda-app-api-production.up.railway.app/api";
 export const API_ORIGIN = API_BASE_URL.replace(/\/api\/?$/, "");
 
 export const API_ENDPOINTS = {
