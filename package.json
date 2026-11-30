@@ -40,12 +40,12 @@
     "typescript": "~6.0.3"
   },
   "scripts": {
-    "start": "npx serve dist -s -l tcp://0.0.0.0:${PORT:-3000}",
-    "build": "npx expo export --platform web",
-    "reset-project": "node ./scripts/reset-project.js",
-    "android": "expo start --android",
-    "ios": "expo start --ios",
-    "web": "expo start --web",
-    "lint": "expo lint"
-  }
+  "build": "npx expo export --platform web",
+  "start": "node server.js",
+  "reset-project": "node ./scripts/reset-project.js",
+  "android": "expo start --android",
+  "ios": "expo start --ios",
+  "web": "expo start --web",
+  "lint": "expo lint"
+}
 }
